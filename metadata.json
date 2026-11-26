@@ -1,0 +1,6 @@
+{
+  "name": "حاسبة المكتبة الذكية",
+  "description": "حاسبة شاملة للمكاتب ومراكز الاستنساخ لاحتساب أسعار الملازم والمستمسكات والاستنساخ السريع مع إصدار وصولات PDF مصغرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
